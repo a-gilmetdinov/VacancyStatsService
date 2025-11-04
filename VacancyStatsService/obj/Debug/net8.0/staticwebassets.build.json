@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "3h7f6pRs61pe3T1L/xpuJBc6KJ2IaEcvKmEpHERtey8=",
+  "Source": "VacancyStatsService",
+  "BasePath": "_content/VacancyStatsService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

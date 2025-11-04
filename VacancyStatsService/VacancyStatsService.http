@@ -1,0 +1,6 @@
+@VacancyStatsService_HostAddress = http://localhost:5132
+
+GET {{VacancyStatsService_HostAddress}}/get-stats
+Accept: application/json
+
+###
